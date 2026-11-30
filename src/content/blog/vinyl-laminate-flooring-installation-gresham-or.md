@@ -23,7 +23,7 @@ If you've searched for a vinyl or laminate flooring installer near Gresham, you'
 
 This guide is for Gresham homeowners choosing both the floor and the installer. It covers what Gresham homes typically need, the difference between LVP, laminate and sheet vinyl, what good prep looks like, and what a fair quote should include.
 
-If your project is mainly the kitchen, see our [Gresham kitchen flooring guide](/blog/kitchen-flooring-gresham-or/). If you're in an older Portland home, see [LVP and laminate installation in Portland](/blog/lvp-laminate-installation-portland-or/).
+If your project is mainly the kitchen, see our [Gresham kitchen flooring guide](/blog/kitchen-flooring-gresham-or/). If you're in an older Portland home, see [LVP and laminate installation in Portland](/blog/lvp-laminate-installation-portland-or/). Still deciding between carpet, hardwood, tile and vinyl? Start with our [Gresham flooring installation guide](/blog/flooring-installation-gresham-or/).
 
 ## What Gresham homes are like underfoot
 
@@ -134,6 +134,7 @@ Or text (360) 525-2962 with the rooms you're doing and a photo of the current fl
 
 ## Related reading
 
+- [Flooring installation in Gresham, OR: every floor type, timelines and installed prices](/blog/flooring-installation-gresham-or/)
 - [LVP vs. laminate in a rainy climate](/blog/lvp-vs-laminate-rainy-climate/)
 - [Local flooring companies near Vancouver, WA and Portland: how to tell who's actually local](/blog/local-flooring-company-vancouver-wa/)
 - [Luxury vinyl plank installation guide](/blog/luxury-vinyl-plank-installation-vancouver-wa/)

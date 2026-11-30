@@ -142,3 +142,4 @@ We install [carpet, hardwood, luxury vinyl plank, laminate, tile and sheet vinyl
 - [Hardwood floor installation in Vancouver, WA: methods, prep and timeline](/blog/hardwood-floor-installation-vancouver-wa/)
 - [Tile installation in Vancouver, WA: prep, large-format tile and timeline](/blog/tile-installation-vancouver-wa/)
 - [Planning a flooring remodel in Clark County](/blog/flooring-remodel-clark-county-wa/)
+- [Flooring installation in Gresham, OR: choosing an installer near you](/blog/flooring-installation-gresham-or/)
