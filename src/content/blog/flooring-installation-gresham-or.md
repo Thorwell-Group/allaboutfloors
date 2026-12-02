@@ -63,7 +63,7 @@ Laminate installs a lot like LVP, with a harder, more scratch-resistant surface 
 
 ### Hardwood
 
-In Gresham, hardwood is usually engineered hardwood running through the main living area, because it handles our humidity swings better than solid wood and can go over concrete. Solid hardwood is nailed to plywood. Either way, the boards need to acclimate and the subfloor needs a moisture reading before install day. Homes over damp crawlspaces are where hardwood goes wrong. See [hardwood flooring in Gresham](/hardwood-flooring-in-gresham-or/) and [hardwood floor installation](/blog/hardwood-floor-installation-vancouver-wa/). If you pull up carpet and find oak, [refinishing](/hardwood-refinishing/) may beat replacing it.
+In Gresham, hardwood is usually engineered hardwood running through the main living area, because it handles our humidity swings better than solid wood and can go over concrete. Solid hardwood is nailed to plywood. Either way, the boards need to acclimate and the subfloor needs a moisture reading before install day. Homes over damp crawlspaces are where hardwood goes wrong. See [hardwood flooring in Gresham](/hardwood-flooring-in-gresham-or/) and our [guide to hardwood floors in Gresham](/blog/hardwood-flooring-gresham-or/). If you pull up carpet and find oak, [refinishing](/hardwood-refinishing/) may beat replacing it.
 
 ### Tile
 

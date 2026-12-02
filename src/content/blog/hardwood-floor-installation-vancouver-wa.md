@@ -103,7 +103,7 @@ Our [Vancouver flooring cost guide](/blog/flooring-cost-vancouver-wa/) puts hard
 
 ## Get a real number
 
-A hardwood quote that was not preceded by a moisture reading and a look at the subfloor is a guess. [Book a free in-home estimate](/free-estimate/) and we will bring full-size samples, measure, read the subfloor, and tell you which installation method your house calls for. We install hardwood across Clark County and the Portland metro, including [Camas](/hardwood-flooring-in-camas-wa/), [Battle Ground](/hardwood-flooring-in-battle-ground-wa/) and [Gresham](/hardwood-flooring-in-gresham-or/). Browse the range on our [hardwood flooring page](/hardwood-flooring/), or call (360) 525-2962.
+A hardwood quote that was not preceded by a moisture reading and a look at the subfloor is a guess. [Book a free in-home estimate](/free-estimate/) and we will bring full-size samples, measure, read the subfloor, and tell you which installation method your house calls for. We install hardwood across Clark County and the Portland metro, including [Camas](/hardwood-flooring-in-camas-wa/), [Battle Ground](/hardwood-flooring-in-battle-ground-wa/) and [Gresham](/hardwood-flooring-in-gresham-or/) (see our [Gresham hardwood guide](/blog/hardwood-flooring-gresham-or/)). Browse the range on our [hardwood flooring page](/hardwood-flooring/), or call (360) 525-2962.
 
 ## Related reading
 

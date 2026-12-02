@@ -62,7 +62,7 @@ A lot of Gresham remodels open the kitchen to the family room by removing a wall
 - **Matte or satin sheen** hides the wear path between the sink, fridge and range far better than gloss. Our [hardwood sheen guide](/blog/hardwood-floor-sheen-vancouver-wa/) explains the difference.
 - **Matching existing oak.** Plenty of 1980s Gresham homes have red oak in the entry or dining room. Sometimes the best plan is to weave new oak into the kitchen and [refinish everything together](/hardwood-refinishing-flooring-in-gresham-or/) so it all matches.
 
-The honest limit: wood of any kind does not survive a slow leak that runs for days. If the dishwasher or fridge is old, weigh that, or put a leak sensor under the sink. See our [Gresham hardwood flooring](/hardwood-flooring-in-gresham-or/) page and the [engineered vs. solid hardwood comparison](/blog/engineered-vs-solid-hardwood-vancouver/).
+The honest limit: wood of any kind does not survive a slow leak that runs for days. If the dishwasher or fridge is old, weigh that, or put a leak sensor under the sink. See our [Gresham hardwood flooring](/hardwood-flooring-in-gresham-or/) page, our [guide to hardwood floors in Gresham](/blog/hardwood-flooring-gresham-or/) and the [engineered vs. solid hardwood comparison](/blog/engineered-vs-solid-hardwood-vancouver/).
 
 ## Tile: the most durable, if the subfloor allows it
 

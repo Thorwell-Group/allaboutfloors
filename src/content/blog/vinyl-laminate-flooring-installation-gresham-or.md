@@ -134,6 +134,7 @@ Or text (360) 525-2962 with the rooms you're doing and a photo of the current fl
 
 ## Related reading
 
+- [Hardwood floors in Gresham, OR: choosing a company, new wood or refinishing](/blog/hardwood-flooring-gresham-or/)
 - [Flooring installation in Gresham, OR: every floor type, timelines and installed prices](/blog/flooring-installation-gresham-or/)
 - [LVP vs. laminate in a rainy climate](/blog/lvp-vs-laminate-rainy-climate/)
 - [Local flooring companies near Vancouver, WA and Portland: how to tell who's actually local](/blog/local-flooring-company-vancouver-wa/)

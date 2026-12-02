@@ -124,6 +124,7 @@ Start with our [hardwood flooring](/hardwood-flooring/) and [hardwood refinishin
 
 ## Related reading
 
+- [Hardwood floors in Gresham, OR: choosing a company, new wood or refinishing](/blog/hardwood-flooring-gresham-or/)
 - [Hardwood floor installation: solid vs. engineered, methods and timeline](/blog/hardwood-floor-installation-vancouver-wa/)
 - [Engineered hardwood flooring: what it is and where it works](/blog/engineered-hardwood-flooring-vancouver-wa/)
 - [Hardwood floor restoration: bringing back old and neglected floors](/blog/hardwood-floor-restoration-vancouver-wa/)
