@@ -17,7 +17,7 @@ faq:
     a: "Yes. We are based in east Vancouver and work with businesses throughout Clark County, including Battle Ground, Brush Prairie, Ridgefield and La Center, and across the river in the Portland metro."
 ---
 
-North Clark County has a lot of buildings that are half workplace, half customer space. A contractor's shop with a front office. A light industrial unit with a showroom and a break room. A retail store with a stockroom out back. The concrete in the shop or warehouse bay usually stays as it is. The parts people sit in, walk through and judge you by need a finished floor.
+North Clark County has a lot of buildings that are half workplace, half customer space. A contractor's shop with a front office. A light industrial unit with a showroom and a break room. A retail store with a stockroom out back. (For storefronts, restaurants, clinics and salons, see [commercial flooring by business type](/blog/commercial-flooring-vancouver-wa/).) The concrete in the shop or warehouse bay usually stays as it is. The parts people sit in, walk through and judge you by need a finished floor.
 
 This guide is for owners and managers of those buildings in [Battle Ground](/flooring-in-battle-ground-wa/), [Brush Prairie](/flooring-in-brush-prairie-wa/), [Ridgefield](/flooring-in-ridgefield-wa/) and [La Center](/flooring-in-la-center-wa/). It covers what goes where and how to get it installed without shutting down.
 
@@ -90,6 +90,7 @@ All About Floors NW is a locally owned flooring company based in east Vancouver,
 
 ## Related reading
 
+- [Commercial flooring in Vancouver, WA for retail, restaurants, clinics, salons and apartments](/blog/commercial-flooring-vancouver-wa/)
 - [Office flooring in Vancouver, WA: carpet tile vs. LVT, costs and after-hours installs](/blog/office-flooring-vancouver-wa/)
 - [Commercial and office flooring options in Vancouver, WA](/blog/commercial-office-flooring-vancouver-wa/)
 - [Flooring for builders and contractors in Vancouver, WA](/blog/flooring-for-builders-contractors-vancouver-wa/)

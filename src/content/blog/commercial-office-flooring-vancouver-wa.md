@@ -15,7 +15,7 @@ faq:
     a: "Yes. From our Vancouver, WA base we serve businesses throughout Clark County and the greater Portland metro area, including offices, retail, and other commercial spaces."
 ---
 
-Commercial floors have a harder job than the ones in your home. They absorb constant foot traffic, rolling chairs and carts, spills, and years of cleaning, all while needing to look presentable to customers and staff. Choosing the right material up front is what keeps a commercial space looking sharp instead of tired. Here's how we think about commercial flooring in Vancouver, WA across the most common business settings.
+Commercial floors have a harder job than the ones in your home. They absorb constant foot traffic, rolling chairs and carts, spills, and years of cleaning, all while needing to look presentable to customers and staff. Choosing the right material up front is what keeps a commercial space looking sharp instead of tired. Here's how we think about commercial flooring in Vancouver, WA across the most common business settings. For a business-by-business breakdown covering retail stores, restaurants, medical and dental offices, salons, gyms, daycares and apartment buildings, see our [commercial flooring guide by business type](/blog/commercial-flooring-vancouver-wa/).
 
 ## Match the floor to the room and the traffic
 
@@ -70,6 +70,7 @@ Planning a commercial or office flooring project? [Request a free estimate](/fre
 
 ## Related reading
 
+- [Commercial flooring in Vancouver, WA for retail, restaurants, clinics, salons and apartments](/blog/commercial-flooring-vancouver-wa/)
 - [Office flooring in Vancouver, WA: carpet tile vs. LVT, costs and after-hours installs](/blog/office-flooring-vancouver-wa/)
 - [Flooring for builders and remodelers: how we work with the trades](/blog/flooring-for-builders-contractors-vancouver-wa/)
 - [Flooring for rental properties: a landlord's guide](/blog/flooring-for-rental-properties-vancouver-wa/)

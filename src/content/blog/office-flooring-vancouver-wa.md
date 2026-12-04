@@ -161,6 +161,7 @@ All About Floors NW has been in business since 1999. Our showroom is at 6700 NE 
 
 ## Related reading
 
+- [Commercial flooring in Vancouver, WA for retail, restaurants, clinics, salons and apartments](/blog/commercial-flooring-vancouver-wa/)
 - [Commercial and office flooring options in Vancouver, WA](/blog/commercial-office-flooring-vancouver-wa/)
 - [Commercial flooring in Battle Ground and north Clark County](/blog/commercial-flooring-battle-ground-north-clark-county-wa/)
 - [Luxury vinyl tile in Vancouver, WA](/blog/luxury-vinyl-tile-vancouver-wa/)
